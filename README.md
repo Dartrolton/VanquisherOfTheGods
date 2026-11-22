@@ -1,7 +1,7 @@
 # Vanquisher of the Gods
 
 **A gameplay overhaul for God of War Ragnarök, with God of War (2018) brought back.**
-Version 2.0 (early access), installed and configured with its own launcher.
+Version 2.0, installed and configured with its own launcher.
 
 **[Download the latest launcher](https://github.com/Dartrolton/VanquisherOfTheGods/releases/latest)** · [Nexus Mods page](https://www.nexusmods.com/godofwarragnarok/mods/260)
 
