@@ -1,7 +1,7 @@
 # Vanquisher of the Gods
 
 **A gameplay overhaul for God of War Ragnarök, with God of War (2018) brought back.**
-Version 2.0, installed and configured with its own launcher.
+Version 2.1, installed and configured with its own launcher.
 
 **[Download the latest launcher](https://github.com/Dartrolton/VanquisherOfTheGods/releases/latest)** · [Nexus Mods page](https://www.nexusmods.com/godofwarragnarok/mods/260)
 
@@ -16,13 +16,14 @@ Hundreds of options, every one switchable from the launcher: combat, Rage, perks
 - **Chaos Mode:** more enemies in every fight, brought in by the game's own encounters. They arrive with their entrances, are counted by the fight, and bosses are never copied.
 - **Skill trees your way:** unlock every skill, finish Labors, and choose Empowered upgrades in the story.
 - **Equipment page:** shields, rage modes, runics, relics, pommels, armor sets and resources, given to the game while it runs.
-- **Combat and Rage:** weapon buffs, 2018 pommel effects, Scenario Buffs, and modified Rage modes.
+- **VOTG Originals:** the God Armor, the Exile's Shroud, Call of the Einherjar, Chaos Runics and more, waiting in chests beside Kratos's house.
+- **Combat and Rage:** Fury and Wrath additions, a longer parry window, 2018 pommels with their effects, and modified Rage modes.
 - **Perks:** choose your starting perks, sorted by weapon and playstyle.
 - **Challenge:** Burdens, Curse of Valhalla and Stronger Enemies.
 
 ## Requirements
 
-- God of War Ragnarök for PC, game version 1.0.650.7780. Newer versions install with a warning.
+- God of War Ragnarök for PC, game version 1.0.668 (the latest) or 1.0.650. Newer versions install with a warning.
 - Windows 10 or 11.
 - Optional: your own God of War (2018) installation, for options marked "uses your 2018 files". No 2018 files are included.
 
